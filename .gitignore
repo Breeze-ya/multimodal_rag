@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local IDE settings
+.idea/
+.vscode/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Runtime state
+chroma_db/
+chat_history/
+data/assets/
+md5.text
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
